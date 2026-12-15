@@ -6,12 +6,12 @@
 
 <h4 align="center">
   <a href="https://github.com/meilisearch/meilisearch">Meilisearch</a> |
-  <a href="https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch">Meilisearch Cloud</a> |
-  <a href="https://www.meilisearch.com/docs">Documentation</a> |
+  <a href="https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=nav">Meilisearch Cloud</a> |
+  <a href="https://www.meilisearch.com/docs?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=nav">Documentation</a> |
   <a href="https://discord.meilisearch.com">Discord</a> |
-  <a href="https://roadmap.meilisearch.com/tabs/1-under-consideration">Roadmap</a> |
-  <a href="https://www.meilisearch.com">Website</a> |
-  <a href="https://www.meilisearch.com/docs/faq">FAQ</a>
+  <a href="https://www.meilisearch.com/roadmap">Roadmap</a> |
+  <a href="https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=nav">Website</a> |
+  <a href="https://www.meilisearch.com/docs/faq?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=nav">FAQ</a>
 </h4>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 <p align="center">⚡ The Meilisearch plugin for Strapi</p>
 
-Meilisearch is an open-source search engine. [Discover what Meilisearch is!](https://github.com/meilisearch/meilisearch)
+[Meilisearch](https://www.meilisearch.com?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=intro) is a search engine for fast, relevant full-text, semantic, and hybrid search. The easiest way to get started and run it in production is [Meilisearch Cloud](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=intro): create a project and get your API credentials in minutes, with no servers to deploy, upgrade, or maintain. The engine is open source under the MIT license, so you can also self-host it.
 
 Add your Strapi content-types into a Meilisearch instance. The plugin listens to modifications made on your content-types and updates Meilisearch accordingly.
 
@@ -31,6 +31,7 @@ Add your Strapi content-types into a Meilisearch instance. The plugin listens to
 
 - [📖 Documentation](#-documentation)
 - [🔧 Installation](#-installation)
+- [☁️ Get a Meilisearch instance](#️-get-a-meilisearch-instance)
 - [🚀 Getting started](#-getting-started)
 - [💅 Customization](#-customization)
 - [💡 Run the Playground](#-run-the-playground)
@@ -41,9 +42,9 @@ Add your Strapi content-types into a Meilisearch instance. The plugin listens to
 
 ## 📖 Documentation
 
-To understand Meilisearch and how it works, see the [Meilisearch's documentation](https://www.meilisearch.com/docs/learn/getting_started/installation).
-
-To understand Strapi and how to create an app, see [Strapi's documentation](https://strapi.io/documentation/developer-docs/latest/getting-started/introduction.html).
+- [Meilisearch documentation](https://www.meilisearch.com/docs/?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=docs) — API reference, guides, [Cloud quick start](https://www.meilisearch.com/docs/getting_started/first_project?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=docs), and [Strapi guide](https://www.meilisearch.com/docs/getting_started/frameworks/strapi?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=docs).
+- [llms.txt](https://www.meilisearch.com/docs/llms.txt) — machine-readable docs index for LLMs and coding agents.
+- [Strapi documentation](https://strapi.io/documentation/developer-docs/latest/getting-started/introduction.html) — guides on creating and configuring a Strapi app.
 
 ## 🔧 Installation
 
@@ -70,12 +71,6 @@ strapi build
 ```
 
 You will need both a running Strapi app and a running Meilisearch instance. For [specific version compatibility, see this section](#-compatibility-with-meilisearch-and-strapi).
-
-### Run Meilisearch <!-- omit in toc -->
-
-⚡️ **Launch, scale, and streamline in minutes with Meilisearch Cloud**—no maintenance, no commitment, cancel anytime. [Try it free now](https://cloud.meilisearch.com/login?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch).
-
-🪨  Prefer to self-host? [Download and deploy](https://www.meilisearch.com/docs/learn/self_hosted/getting_started_with_self_hosted_meilisearch?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch) our fast, open-source search engine on your own infrastructure.
 
 ### 🏃‍♂️ Run Strapi <!-- omit in toc -->
 
@@ -105,6 +100,15 @@ You can use Docker to run Meilisearch and Strapi on the same server. A Docker co
 
 To run the Docker script add both files `Dockerfile` and `docker-compose.yaml` at the root of your Strapi project and run it with the following command: `docker-compose up`.
 
+## ☁️ Get a Meilisearch instance
+
+Before configuring `strapi-plugin-meilisearch`, you need a Meilisearch host URL and an API key:
+
+- **Meilisearch Cloud (recommended):** Managed Meilisearch with no servers to deploy, upgrade, or maintain, plus monitoring, search analytics, and team management. [Start a 14-day trial](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=get-started), create a project, and copy your project URL and API key from project settings.
+- **Self-hosted (MIT / Enterprise):** Run the open-source engine on your own infrastructure, or scale with Enterprise Edition. See the [local installation guide](https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=get-started).
+
+Both options run the same engine and expose the same API, so this plugin works identically with either. You can also [migrate a self-hosted instance to Meilisearch Cloud](https://www.meilisearch.com/docs/resources/migration/migrating_cloud?utm_campaign=oss&utm_source=github&utm_medium=strapi-plugin-meilisearch&utm_content=get-started) later.
+
 ## 🚀 Getting started
 
 Now that you have installed the plugin, a running Meilisearch instance and, a running Strapi app, let's go to the plugin page on your admin dashboard.
@@ -125,7 +129,7 @@ The credentials are composed of:
 
 You can add your Meilisearch credentials in the `settings` tab on the Meilisearch plugin page.
 
-For example, using the credentials from the section above: [`Run Meilisearch`](#-run-meilisearch), the following screen shows where the information should be.
+For example, using the credentials from the section above: [Get a Meilisearch instance](#️-get-a-meilisearch-instance), the following screen shows where the information should be.
 
 <p align="center">
 <img src="./assets/credentials-tab.png" alt="Add your credentials" width="600"/>
@@ -145,9 +149,9 @@ module.exports = () => ({
   meilisearch: {
     config: {
       // Your meili host
-      host: 'http://localhost:7700',
+      host: 'https://ms-url-example.meilisearch.io',
       // Your master key or private key
-      apiKey: 'masterKey',
+      apiKey: 'YOUR_API_KEY',
     },
   },
 })
@@ -528,7 +532,7 @@ You can have a quick preview with the following code in an HTML file. Create an 
       const search = instantsearch({
         indexName: 'restaurant',
         searchClient: instantMeiliSearch(
-          'http://localhost:7700',
+          'https://ms-url-example.meilisearch.io',
           'publicKey', // Use the public key not the private or master key to search.
         ),
       })
@@ -567,7 +571,7 @@ The following code is a setup that will output a restaurant after a search.
 import { MeiliSearch } from 'meilisearch'
 ;(async () => {
   const client = new MeiliSearch({
-    host: 'http://127.0.0.1:7700',
+    host: 'https://ms-url-example.meilisearch.io',
     apiKey: 'publicKey', // Use the public key not the private or master key to search.
   })
 
