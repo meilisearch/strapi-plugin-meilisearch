@@ -129,7 +129,7 @@ First, you need to configure credentials via the Strapi config, or on the plugin
 The credentials are composed of:
 
 - The `host`: The url to your running Meilisearch instance.
-- Give the plugin an API key scoped to the indexes it manages. When you [create the key](https://www.meilisearch.com/docs/reference/api/keys/create-api-key#body-actions), grant these actions:
+- The `apiKey`: An API key scoped to the indexes the plugin manages. When you [create the key](https://www.meilisearch.com/docs/reference/api/keys/create-api-key#body-actions), grant these actions:
   - `stats.get` to list indexed content types and their document counts.
   - `indexes.create` and `indexes.delete` to create indexes during indexing and remove them when a content type is removed.
   - `documents.add` and `documents.delete` to synchronize new, updated, and deleted entries.
