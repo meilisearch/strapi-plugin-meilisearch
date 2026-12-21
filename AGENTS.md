@@ -18,7 +18,7 @@ Use your tools to spawn subagents:
 
 - Use `yarn`, not `npm`
 - Use `nvm use` to use the correct Node version
-- Meilisearch JS client is `0.48.2`; use `client.getTasks({ indexUids: [...] })` for tasks, not `waitTask` from >= 0.50.
+- Meilisearch JS client is `0.64.2`; use `client.tasks.getTasks({ indexUids: [...] })` or `.waitTask()` for tasks.
 
 Services:
 - Run Meilisearch locally with `docker run --rm -p 7700:7700 -e MEILI_MASTER_KEY=masterKey getmeili/meilisearch-enterprise:latest`

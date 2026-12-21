@@ -11,20 +11,20 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/plugin-users-permissions": "5.49.0",
-    "@strapi/strapi": "5.49.0",
-    "better-sqlite3": "9.4.3",
+    "@strapi/plugin-users-permissions": "5.67.0",
+    "@strapi/strapi": "5.67.0",
+    "better-sqlite3": "^13.2.0",
     "fs-extra": "^10.0.0",
-    "meilisearch": "0.58.0",
+    "meilisearch": "0.64.2",
     "mime-types": "^2.1.27",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
-    "react-router-dom": "^6.0.0",
+    "react-router-dom": "^6.30.6",
     "strapi-plugin-meilisearch": "link:.yalc/strapi-plugin-meilisearch",
-    "styled-components": "^6.0.0"
+    "styled-components": "^6.7.0"
   },
   "engines": {
-    "node": ">=20 <21",
+    "node": ">=22.0.0 <=26.x.x",
     "npm": ">=6.0.0"
   },
   "author": {
