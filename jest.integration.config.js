@@ -16,4 +16,5 @@ module.exports = {
   collectCoverage: false,
   testTimeout: 120000, // 120s for polling Meilisearch + waiting for indexing
   clearMocks: true,
+  transformIgnorePatterns: ['/node_modules/(?!(meilisearch)/)'],
 }

@@ -1,5 +1,5 @@
 import createMeilisearchService from '../services/meilisearch'
-import { MeiliSearch as Meilisearch } from 'meilisearch'
+import { Meilisearch } from 'meilisearch'
 import { createLocaleMeilisearchContext } from './utils/meilisearch-locale-helpers.js'
 
 import { createStrapiMock, mockLogger } from '../__mocks__/strapi'
