@@ -11,7 +11,7 @@ jobs:
   publish-npm:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ./.github/actions/setup-node-and-deps
       - name: Check release validity
         run: sh .github/scripts/check-release.sh
@@ -21,11 +21,7 @@ jobs:
         run: yarn install --frozen-lockfile
       - name: Build
         run: yarn build
-      # Trusted publishing needs Node >= 22.14 and npm >= 11.5.1. The build above stays on Node 20.
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '22'
-          registry-url: https://registry.npmjs.org/
+      # Trusted publishing needs Node >= 22.14 (provided by .nvmrc via setup-node-and-deps) and npm >= 11.5.1.
       - name: Install npm with trusted publishing support
         run: npm install -g npm@11
       - name: Publish with latest tag
