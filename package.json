@@ -64,7 +64,7 @@
     "@strapi/strapi": "5.67.0",
     "@types/jest": "^30.0.0",
     "babel-jest": "^30.5.2",
-    "better-sqlite3": "^13.2.0",
+    "better-sqlite3": "^12.11.1",
     "concurrently": "^10.1.0",
     "cypress": "^16.6.0",
     "eslint": "^10.17.0",
