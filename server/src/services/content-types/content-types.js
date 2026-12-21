@@ -16,12 +16,10 @@ const removeIgnoredAPIs = ({ contentTypes }) => {
   const contentTypeUids = Object.keys(contentTypes)
 
   return contentTypeUids.reduce((sanitized, contentType) => {
-    if (
-      !(
-        IGNORED_PLUGINS.includes(contentTypes[contentType].plugin) ||
-        IGNORED_CONTENT_TYPES.includes(contentType)
-      )
-    ) {
+    if (!(
+      IGNORED_PLUGINS.includes(contentTypes[contentType].plugin) ||
+      IGNORED_CONTENT_TYPES.includes(contentType)
+    )) {
       sanitized[contentType] = contentTypes[contentType]
     }
     return sanitized
