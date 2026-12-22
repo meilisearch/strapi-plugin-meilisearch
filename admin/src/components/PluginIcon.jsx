@@ -6,6 +6,9 @@
 
 import React from 'react'
 
+/**
+ * Renders the Meilisearch logo as an inline SVG for the Strapi menu icon.
+ */
 const PluginIcon = () => (
   <svg width="20" height="20" viewBox="0 0 1154 675" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
     <path d="M0 674.999L213.206 127.851C243.251 50.7473 317.348 0 399.881 0H528.421L315.214 547.148C285.17 624.252 211.073 674.999 128.539 674.999H0Z"/>
