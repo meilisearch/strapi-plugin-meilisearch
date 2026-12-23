@@ -57,8 +57,8 @@
     "styled-components": "^6.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.21",
-    "@babel/preset-env": "^7.29.20",
+    "@babel/core": "^8.1.9",
+    "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@strapi/sdk-plugin": "^6.1.1",
     "@strapi/strapi": "5.67.0",
