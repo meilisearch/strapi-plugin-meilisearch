@@ -1,22 +1,22 @@
-import { MeiliSearch } from 'meilisearch'
+import { Meilisearch } from 'meilisearch'
 
 /**
  * Build a Meilisearch client from test environment variables.
  *
- * @returns {MeiliSearch} Meilisearch client instance.
+ * @returns {Meilisearch} Meilisearch client instance.
  */
 export function createMeilisearchClient() {
   const host = process.env.MEILISEARCH_HOST || 'http://localhost:7700'
   const apiKey = process.env.MEILISEARCH_API_KEY || 'masterKey'
 
-  return new MeiliSearch({ host, apiKey })
+  return new Meilisearch({ host, apiKey })
 }
 
 /**
  * Wait until no tasks are enqueued/processing for a specific index.
  *
  * @param {object} options
- * @param {MeiliSearch} options.client - Meilisearch client.
+ * @param {Meilisearch} options.client - Meilisearch client.
  * @param {string} options.indexUid - Index identifier.
  * @param {number} [options.timeoutMs=60000] - Maximum wait time.
  * @param {number} [options.pollIntervalMs=250] - Polling interval.
@@ -32,7 +32,7 @@ export async function waitForIndexTasksToFinish({
   const start = Date.now()
 
   while (true) {
-    const { results } = await client.getTasks({ indexUids: [indexUid] })
+    const { results } = await client.tasks.getTasks({ indexUids: [indexUid] })
     const hasRunningTasks = results.some(
       task => task.status === 'enqueued' || task.status === 'processing',
     )
@@ -53,7 +53,7 @@ export async function waitForIndexTasksToFinish({
  * Delete and recreate the index to guarantee a clean state.
  *
  * @param {object} options
- * @param {MeiliSearch} options.client - Meilisearch client.
+ * @param {Meilisearch} options.client - Meilisearch client.
  * @param {string} options.indexUid - Index identifier.
  *
  * @returns {Promise<void>}
@@ -71,7 +71,7 @@ export async function resetIndex({ client, indexUid }) {
  * Read a document from Meilisearch, returning null if it does not exist.
  *
  * @param {object} options
- * @param {MeiliSearch} options.client - Meilisearch client.
+ * @param {Meilisearch} options.client - Meilisearch client.
  * @param {string} options.indexUid - Index identifier.
  * @param {string} options.documentId - Document identifier in Meilisearch.
  *

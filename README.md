@@ -576,9 +576,9 @@ You can also use [meilisearch-js](https://github.com/meilisearch/meilisearch-js)
 The following code is a setup that will output a restaurant after a search.
 
 ```javascript
-import { MeiliSearch } from 'meilisearch'
+import { Meilisearch } from 'meilisearch'
 ;(async () => {
-  const client = new MeiliSearch({
+  const client = new Meilisearch({
     host: 'https://ms-url-example.meilisearch.io',
     apiKey: 'publicKey', // Use the public key not the private or master key to search.
   })
@@ -643,7 +643,7 @@ This package guarantees compatibility with [version v1.x of Meilisearch](https:/
 
 **Node**:
 
-- NodeJS >= 20
+- NodeJS >= 22
 
 **We recommend always using the latest version of Strapi to start your new projects**.
 

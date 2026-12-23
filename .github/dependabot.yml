@@ -7,6 +7,10 @@ updates:
     labels:
       - 'dependencies'
     rebase-strategy: disabled
+    groups:
+      github-actions:
+        patterns:
+          - "*"
 
   - package-ecosystem: npm
     directory: "/"
@@ -23,12 +27,21 @@ updates:
         patterns:
           - "@strapi*"
           - "meilisearch"
+      peers-and-runtime:
+        patterns:
+          - "better-sqlite3"
+          - "styled-components"
+          - "react-router-dom"
       development:
         patterns:
           - "eslint*"
+          - "@eslint/*"
           - "concurrently"
-          - "@types*"
-          - "prettier"
+          - "@types/*"
+          - "prettier*"
+          - "@babel/*"
+          - "globals"
+          - "cypress"
       test:
         patterns:
           - "*jest*"

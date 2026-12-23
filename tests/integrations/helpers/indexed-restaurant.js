@@ -29,7 +29,7 @@ export function localizedRestaurantMeilisearchId(documentId, locale) {
  * Meilisearch stores this fixture with `_meilisearch_id = restaurant-<documentId>`.
  *
  * @param {object} options
- * @param {import('meilisearch').MeiliSearch} options.client
+ * @param {import('meilisearch').Meilisearch} options.client
  * @param {string} options.indexUid
  * @param {string} options.documentId - Strapi document id.
  *
@@ -54,7 +54,7 @@ export async function getIndexedRestaurantByDocumentId({
  * `_meilisearch_id = restaurant-<documentId>-<locale>`.
  *
  * @param {object} options
- * @param {import('meilisearch').MeiliSearch} options.client
+ * @param {import('meilisearch').Meilisearch} options.client
  * @param {string} options.indexUid
  * @param {string} options.documentId - Strapi document id.
  * @param {string} options.locale - i18n locale code.

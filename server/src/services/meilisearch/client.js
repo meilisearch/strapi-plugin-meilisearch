@@ -1,4 +1,4 @@
-import { MeiliSearch as Meilisearch } from 'meilisearch'
+import { Meilisearch } from 'meilisearch'
 import { version } from '../../../../package.json'
 
 /**

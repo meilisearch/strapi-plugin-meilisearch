@@ -57,4 +57,4 @@ const mock = jest.fn().mockImplementation(() => {
   }
 })
 
-export const MeiliSearch = mock
+export const Meilisearch = mock

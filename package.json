@@ -44,44 +44,41 @@
     "dist"
   ],
   "dependencies": {
-    "@strapi/design-system": ">=2.0.0-rc.14 <2.6.0",
-    "@strapi/icons": ">=2.0.0-rc.14 <2.6.0",
-    "meilisearch": "0.48.2"
+    "@strapi/design-system": "^2.0.0-rc.14",
+    "@strapi/icons": "^2.0.0-rc.14",
+    "meilisearch": "0.64.2"
   },
   "peerDependencies": {
-    "@strapi/sdk-plugin": "^5.2.8",
+    "@strapi/sdk-plugin": "^5.2.8 || ^6.0.0",
     "@strapi/strapi": "^5.45.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
     "react-router-dom": "^6.30.3",
-    "styled-components": "^6.3.11"
+    "styled-components": "^6.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.0",
-    "@babel/preset-env": "^7.29.0",
+    "@babel/core": "^7.29.21",
+    "@babel/preset-env": "^7.29.20",
     "@eslint/js": "^10.0.1",
-    "@strapi/sdk-plugin": "^5.2.8",
-    "@strapi/strapi": "5.49.0",
+    "@strapi/sdk-plugin": "^6.1.1",
+    "@strapi/strapi": "5.67.0",
     "@types/jest": "^30.0.0",
-    "babel-jest": "^30.2.0",
-    "better-sqlite3": "^12.8.0",
-    "concurrently": "^9.2.1",
-    "cypress": "^15.11.0",
-    "eslint": "^10.0.2",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-cypress": "^6.1.0",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-prettier": "^5.5.5",
-    "eslint-plugin-promise": "^7.2.1",
+    "babel-jest": "^30.5.2",
+    "better-sqlite3": "^12.11.1",
+    "concurrently": "^10.1.0",
+    "cypress": "^16.6.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-cypress": "^7.3.0",
+    "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-react": "^7.37.5",
-    "globals": "^17.4.0",
-    "jest": "^30.2.0",
-    "prettier": "3.8.1",
+    "globals": "^17.15.0",
+    "jest": "^30.5.2",
+    "prettier": "3.10.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.30.3",
-    "styled-components": "^6.3.11"
+    "react-router-dom": "^6.30.6",
+    "styled-components": "^6.7.0"
   },
   "author": {
     "name": "Charlotte Vermandel <charlotte@meilisearch.com>"
@@ -93,7 +90,7 @@
   ],
   "engines": {
     "npm": ">=6.0.0",
-    "node": ">=20 <21"
+    "node": ">=22.0.0 <=26.x.x"
   },
   "bugs": {
     "url": "https://github.com/meilisearch/strapi-plugin-meilisearch/issues"
