@@ -450,13 +450,24 @@ describe('Meilisearch features', () => {
         cy.get('main')
           .contains('tr', uniqueName)
           .contains('button[type="button"]', 'Row actions')
+          // Newly listed rows can render this trigger as aria-disabled while
+          // document actions load. Cypress still clicks aria-disabled buttons,
+          // but the menu never opens.
+          .should('not.have.attr', 'aria-disabled', 'true')
           .click()
         cy.get('div[role="menu"]')
           .contains('div[role="menuitem"]', 'Delete')
           .click()
         cy.confirm()
+        cy.contains('Deleted document', { timeout: TIMEOUT_MS }).should(
+          'be.visible',
+        )
 
-        // Verify entry is gone
+        // Delete keeps the list search open, so the collapsed Search button is
+        // gone. Revisit the list and search again to confirm the entry is gone.
+        cy.visit(
+          `${adminUrl}/content-manager/collection-types/api::restaurant.restaurant`,
+        )
         cy.get('main').contains('button', 'Search').click()
         cy.get('main').find('input[name="search"]').clear()
         cy.get('main').find('input[name="search"]').type(`${uniqueName}{enter}`)
