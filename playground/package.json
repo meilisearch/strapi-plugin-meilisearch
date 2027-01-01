@@ -11,8 +11,8 @@
     "strapi": "strapi"
   },
   "dependencies": {
-    "@strapi/plugin-users-permissions": "5.67.0",
-    "@strapi/strapi": "5.67.0",
+    "@strapi/plugin-users-permissions": "5.68.0",
+    "@strapi/strapi": "5.68.0",
     "better-sqlite3": "^12.11.1",
     "fs-extra": "^10.0.0",
     "meilisearch": "0.64.2",
