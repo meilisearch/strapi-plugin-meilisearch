@@ -44,8 +44,8 @@
     "dist"
   ],
   "dependencies": {
-    "@strapi/design-system": "^2.0.0-rc.14",
-    "@strapi/icons": "^2.0.0-rc.14",
+    "@strapi/design-system": "^2.7.0",
+    "@strapi/icons": "^2.7.0",
     "meilisearch": "0.64.2"
   },
   "peerDependencies": {
@@ -61,7 +61,7 @@
     "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@strapi/sdk-plugin": "^6.1.1",
-    "@strapi/strapi": "5.67.0",
+    "@strapi/strapi": "5.68.0",
     "@types/jest": "^30.0.0",
     "babel-jest": "^30.5.2",
     "better-sqlite3": "^13.2.0",
