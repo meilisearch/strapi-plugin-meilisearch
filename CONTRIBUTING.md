@@ -44,7 +44,7 @@ This repository contains two packages:
 
 ### Setup <!-- omit in toc -->
 
-You can set up your local environment natively or using `docker` (see [`docker-compose.yml`](./docker-compose.yml)).
+You can set up your local environment natively or using `docker` (see [`docker-compose.yaml`](./docker-compose.yaml)).
 
 Install dependencies of the Strapi plugin:
 
@@ -117,11 +117,14 @@ yarn test
 **With the Cypress app**
 
 ```bash
-# Starts playground + opens Cypress UI
-yarn test:e2e:watch
+# In one terminal: start the playground
+yarn playground:dev
+
+# In another terminal: open Cypress
+yarn cypress open
 ```
 
-This command starts the Strapi playground via `yarn playground:dev` and opens Cypress in interactive mode using the default `develop` environment configuration.
+Cypress opens in interactive mode using the default `develop` environment configuration.
 
 **In the Terminal**
 
